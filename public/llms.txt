@@ -27,7 +27,7 @@ Eligibly est un moteur de détection de leads vertical, conçu pour les cabinets
 - [Tarifs](/tarifs): À partir de 10 € par lead qualifié, devis personnalisé, pilote 14 jours sans carte bancaire.
 - [Valeur client et simulateur ROI IA](/simulateur-roi-ia-cabinet): À 250 € HT/mois, un client représente 3 000 € HT sur douze mois complets, pas un bénéfice. Calcul ajustable des honoraires, de la marge contributive, de la rétention et du coût d'acquisition ; simulateur des gains IA complémentaire.
 - [Demander une démo](/demo): Démonstration personnalisée du moteur de détection.
-- [À propos](/a-propos): Mission, équipe, vision « Détectez. Scorez. Signez. ».
+- [À propos](/a-propos): Mission, équipe, vision « Détectez. Scorez. Signez. ». Fondateur : Daniel Lahyani, fondateur de Jade Conseil (https://jadeconseil.tech/le-studio).
 - [Ressources](/ressources): Playbooks, calculateurs, guides de prospection pour experts-comptables.
 
 ## Pages piliers & référence

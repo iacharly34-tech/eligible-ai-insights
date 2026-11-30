@@ -34,7 +34,7 @@ Deux offres pour développer votre cabinet : Marque & visibilité, puis Détecti
 ## Pages métier et comparatifs
 
 ### [À propos d'Eligibly : l'équipe derrière les leads pour cabinets EC](https://eligibly.ai/a-propos)
-Eligibly aide les cabinets d'expertise comptable à détecter et qualifier les sociétés nouvellement créées. Mission, équipe, sources de données et engagements.
+Eligibly aide les cabinets d'expertise comptable à détecter et qualifier les sociétés nouvellement créées. Mission, équipe, Daniel Lahyani (fondateur de Jade Conseil), sources de données et engagements.
 
 ### [Alternatives à PrimoLead pour cabinets d'expertise comptable](https://eligibly.ai/alternatives-primolead-experts-comptables)
 Comparatif neutre : PrimoLead, Corporama, Societe.com, Eligibly. Sources, filtres, scoring, canaux d'activation, prix, essai. Choisir le bon outil de génération de leads pour son cabinet EC.
@@ -142,8 +142,8 @@ Baromètre 2026 de l'acquisition client en cabinet EC : CAC, CPL, mix de canaux,
 ### [Baromètre des nouvelles sociétés commerciales — Édition juillet 2026](https://eligibly.ai/blog/barometre-immatriculations-juillet-2026)
 Baromètre juillet 2026 : 718 immatriculations analysées, +11,8% vs juin, concentration Tech/Conseil/E-commerce/CHR, capital médian 1 000 €. Signaux structurés pour les cabinets EC.
 
-### [Cas client EM Partners : 95 avis Google 5,0/5 pour un cabinet EC](https://eligibly.ai/blog/cas-client-empartners)
-Comment le cabinet EM Partners a structuré son site, sa fiche Google et son référencement local : périmètre de l'accompagnement, étapes et résultats vérifiables.
+### [Cas client EM Partners : 3 leads qualifiés par semaine en 6 mois](https://eligibly.ai/blog/cas-client-empartners)
+Cabinet EC en création : marque, site, fiche Google (95 avis 5,0/5) puis moteur Eligibly. Résultats à 6 mois : 3 leads/semaine, ≈ 35 % en rendez-vous, signature en 12 jours.
 
 ### [Churn en cabinet d'expertise comptable : mesurer et réduire l'attrition](https://eligibly.ai/blog/churn-cabinet-expertise-comptable)
 Churn en cabinet d'expertise comptable : formule du taux d'attrition, impact sur les honoraires récurrents, causes de départ, signaux faibles et 6 leviers pour fidéliser le portefeuille.

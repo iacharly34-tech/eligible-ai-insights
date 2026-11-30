@@ -165,6 +165,37 @@ const APropos = () => {
                     {en ? "Headquartered in Paris · 100% French team" : "Siège à Paris · équipe 100% française"}
                   </span>
                 </div>
+                <div className="mt-6 rounded-xl border border-border bg-card p-5">
+                  <p className="text-sm leading-relaxed text-foreground">
+                    {en ? (
+                      <>
+                        <span className="font-semibold">Daniel Lahyani</span>, founder of{" "}
+                        <a
+                          href="https://jadeconseil.tech/le-studio"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-medium text-primary underline underline-offset-4 hover:opacity-80"
+                        >
+                          Jade Conseil
+                        </a>
+                        , the studio behind Eligibly.
+                      </>
+                    ) : (
+                      <>
+                        <span className="font-semibold">Daniel Lahyani</span>, fondateur de{" "}
+                        <a
+                          href="https://jadeconseil.tech/le-studio"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-medium text-primary underline underline-offset-4 hover:opacity-80"
+                        >
+                          Jade Conseil
+                        </a>
+                        , le studio derrière Eligibly.
+                      </>
+                    )}
+                  </p>
+                </div>
               </div>
             </div>
           </div>
