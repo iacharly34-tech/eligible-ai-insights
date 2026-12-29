@@ -72,7 +72,7 @@ const MarketingCabinetComptable = () => (
                   <tr><td>4-5 · Fiche Google et avis</td><td>Fiche structurée, coordonnées harmonisées sur les annuaires, demande d'avis après chaque livrable : 95 avis, 5,0/5.</td><td>EM Partners</td></tr>
                   <tr><td>6-7 · Référencement et moteurs de réponse</td><td>Guides sur les décisions du dirigeant (trésorerie à 13 semaines, TVA, rémunération) reliés à la mission correspondante, et FAQ rédigée comme des réponses de cabinet.</td><td>San Group</td></tr>
                   <tr><td>Parcours de contact</td><td>Premier échange de 30 minutes, message WhatsApp pré-rempli (société, forme juridique, sujet, échéance), formulaire ouvert avec le besoin déjà sélectionné.</td><td>San Group</td></tr>
-                  <tr><td>9 · Outbound sur immatriculations</td><td>Détection quotidienne activée en février 2026. Six mois plus tard, chiffres confirmés par le cabinet : 3 leads qualifiés par semaine, environ 35 % en rendez-vous, 12 jours de délai médian de signature.</td><td>EM Partners</td></tr>
+                  <tr><td>9 · Outbound sur immatriculations</td><td>Détection quotidienne activée en février 2026. Six mois plus tard, chiffres confirmés par le cabinet : 3 leads qualifiés par semaine, environ 35 % en rendez-vous, 12 jours de délai médian entre premier contact et signature.</td><td>EM Partners</td></tr>
                 </tbody>
               </table>
             </div>

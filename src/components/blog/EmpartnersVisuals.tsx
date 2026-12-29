@@ -391,7 +391,7 @@ export const EmpartnersDealsWon = ({ lang = "fr" as Lang }) => (
       {[
         { v: "3", l: t(lang, "leads qualifiés / semaine", "qualified leads / week") },
         { v: "~35 %", l: t(lang, "leads transformés en rendez-vous", "leads turned into meetings") },
-        { v: "12 j", l: t(lang, "délai médian de signature", "median time to signature") },
+        { v: "12 j", l: t(lang, "du premier contact à la signature", "from first contact to signature") },
         { v: t(lang, "Févr. 2026", "Feb. 2026"), l: t(lang, "activation du moteur", "engine activation") },
       ].map((s) => (
         <div key={s.l} className="rounded-xl border border-border bg-background p-4 text-center">
