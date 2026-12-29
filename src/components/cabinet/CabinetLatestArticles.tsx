@@ -11,16 +11,16 @@ const LATEST = [
       "Site, fiche Google (5,0/5 sur 95 avis), indexation dans les assistants IA et digest quotidien de leads : le détail de ce qui a été construit.",
   },
   {
-    href: "/blog/barometre-immatriculations-juillet-2026",
-    kicker: "Baromètre mensuel",
-    title: "Baromètre des immatriculations — juillet 2026",
+    href: "/blog/cas-client-san-group",
+    kicker: "Cas client",
+    title: "San Group : rendre les missions du cabinet concrètes sur son site",
     excerpt:
-      "Volumes SASU/SAS/EURL/SARL/SEL, dynamique par région et par secteur, lecture opérationnelle pour cadrer votre prospection.",
+      "Identité, site, contenus et parcours de contact : les choix effectués pour le cabinet de Claire et Ilan Koohen à Levallois-Perret.",
   },
   {
     href: "/blog/guide-demarchage-client-expert-comptable",
-    kicker: "Kit marketing",
-    title: "Kit marketing 2026 pour experts-comptables : 12 axes et une checklist",
+    kicker: "Guide",
+    title: "Démarcher et trouver des clients quand on est expert-comptable",
     excerpt:
       "Prescripteurs, lead magnets, IA, séquences multicanal : ce qui produit réellement des rendez-vous en cabinet.",
   },

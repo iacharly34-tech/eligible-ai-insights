@@ -24,7 +24,7 @@ const ReferencementLocalExpertComptable = () => (
     related={[
       { title: "Créer le site web d'un cabinet d'expertise comptable", href: "/blog/creer-site-web-expert-comptable-guide" },
       { title: "Visibilité de l'expert-comptable : search et assistants IA", href: "/visibilite-expert-comptable" },
-      { title: "Kit marketing 2026 pour experts-comptables", href: "/blog/guide-demarchage-client-expert-comptable" },
+      { title: "Démarcher et trouver des clients quand on est expert-comptable", href: "/blog/guide-demarchage-client-expert-comptable" },
     ]}
   >
     <p>

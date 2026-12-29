@@ -24,7 +24,7 @@ const SiteWebExpertComptable = () => (
     ]}
     related={[
       { title: "Référencement local d'un expert-comptable : la méthode complète", href: "/blog/referencement-local-expert-comptable" },
-      { title: "Kit marketing 2026 pour experts-comptables", href: "/blog/guide-demarchage-client-expert-comptable" },
+      { title: "Démarcher et trouver des clients quand on est expert-comptable", href: "/blog/guide-demarchage-client-expert-comptable" },
       { title: "Cas client Empartners : présence digitale complète", href: "/blog/cas-client-empartners" },
     ]}
   >

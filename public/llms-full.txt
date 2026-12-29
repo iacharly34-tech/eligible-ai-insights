@@ -61,7 +61,7 @@ Créez votre compte Eligibly et démarrez votre pilote de 14 jours gratuit, sans
 Logiciel de génération de leads vertical pour cabinets d'expertise comptable. Détection SASU/SAS/EURL/SARL/SEL immatriculées, scoring expliqué, canaux d'activation. Sources INPI · Sirene · BODACC. Pilote 14 j sans CB.
 
 ### [Marketing cabinet comptable : le plan en 12 axes (2026)](https://eligibly.ai/marketing-cabinet-comptable)
-Plan marketing complet pour cabinet d'expertise comptable : positionnement, visibilité locale, contenus, avis clients, prospection et mesure. Axes priorisés par effort et impact.
+Plan marketing d'un cabinet d'expertise comptable en 12 axes, illustré par deux cabinets accompagnés : San Group et EM Partners. Priorités, calendrier et indicateurs.
 
 ### [Marque & visibilité expert-comptable — l'offre Eligibly (2026)](https://eligibly.ai/marque-et-visibilite-expert-comptable)
 Offre marque & visibilité pour cabinet d'expertise comptable : actifs digitaux, cas clients documentés, calculateur d'impact visibilité et tableaux de bord de maturité.
@@ -76,7 +76,7 @@ Gérez vos préférences d'abonnement à la newsletter Eligibly.
 Site, fiche Google, avis, LinkedIn, annuaires : les 10 actions prioritaires pour la présence en ligne d'un cabinet d'expertise comptable, avec coûts et cadence réaliste.
 
 ### [Prospection cabinet comptable — La méthode 2026 (guide complet)](https://eligibly.ai/prospection-cabinet-comptable)
-Structurer une prospection rentable pour cabinet EC en 2026 : sourcing, scoring, séquences multicanal, gouvernance, KPIs. Guide opérationnel + modèles.
+Structurer une prospection rentable pour cabinet EC en 2026 : sourcing, scoring, coût d'acquisition client (CAC), séquences multicanal et KPIs.
 
 ### [Prospection expert-comptable : méthodes, canaux et cadence (2026)](https://eligibly.ai/prospection-expert-comptable)
 Prospection pour expert-comptable : ciblage des nouvelles immatriculations, séquences multicanal, cadence réaliste et cadre déontologique. Méthode opérationnelle et KPIs.
@@ -145,6 +145,9 @@ Baromètre juillet 2026 : 718 immatriculations analysées, +11,8% vs juin, conce
 ### [Cas client EM Partners : 3 leads qualifiés par semaine en 6 mois](https://eligibly.ai/blog/cas-client-empartners)
 Cabinet EC en création : marque, site, fiche Google (95 avis 5,0/5) puis moteur Eligibly. Résultats à 6 mois : 3 leads/semaine, ≈ 35 % en rendez-vous, signature en 12 jours.
 
+### [Cas client San Group : identité, site, contenus et parcours de contact](https://eligibly.ai/blog/cas-client-san-group)
+Cabinet d'expertise comptable à Levallois-Perret accompagné par Eligibly sur quatre volets : positionnement, site, contenus et référencement, parcours de contact. Choix et livrables détaillés.
+
 ### [Churn en cabinet d'expertise comptable : mesurer et réduire l'attrition](https://eligibly.ai/blog/churn-cabinet-expertise-comptable)
 Churn en cabinet d'expertise comptable : formule du taux d'attrition, impact sur les honoraires récurrents, causes de départ, signaux faibles et 6 leviers pour fidéliser le portefeuille.
 
@@ -166,8 +169,8 @@ Optimiser la fiche Google Business Profile d'un cabinet d'expertise comptable : 
 ### [Fichier de SIRET vs plan d'action : ce qui change vraiment pour un cabinet EC](https://eligibly.ai/blog/fichier-siret-vs-plan-action-comptable)
 Comparatif approfondi entre les fichiers de SIRET pour cabinets d'expertise comptable et une plateforme qui livre scoring, canal recommandé et accroche prête à envoyer.
 
-### [Démarcher des clients quand on est expert-comptable : guide 2026](https://eligibly.ai/blog/guide-demarchage-client-expert-comptable)
-Ce que la déontologie autorise, qui cibler, quels canaux utiliser et quoi dire au premier contact. Méthode pas à pas et sources CNOEC, Légifrance, INSEE.
+### [Démarcher et trouver des clients : guide expert-comptable 2026](https://eligibly.ai/blog/guide-demarchage-client-expert-comptable)
+Comment un expert-comptable peut démarcher et signer de nouveaux clients : cadre déontologique, cible, canaux, messages de premier contact, erreurs à éviter et deux cas de cabinets.
 
 ### [Construire l'ICP d'un cabinet d'expertise comptable : la méthode en 5 étapes](https://eligibly.ai/blog/icp-cabinet-expertise-comptable)
 Méthode pas-à-pas pour définir l'Ideal Customer Profile d'un cabinet d'expertise comptable : critères durs, signaux, verticales sous-exploitées, exclusions, et conversion en filtres opérationnels.

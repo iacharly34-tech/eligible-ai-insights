@@ -75,14 +75,15 @@ Eligibly est un moteur de détection de leads vertical, conçu pour les cabinets
 - [Coût d'acquisition client d'un cabinet comptable](/blog/cout-acquisition-client-cabinet-comptable): Méthode de calcul du CAC et repères par canal.
 - [ICP d'un cabinet d'expertise comptable](/blog/icp-cabinet-expertise-comptable): Comment définir son client idéal et le traduire en filtres.
 - [Playbook prospection cabinet EC 2026](/blog/playbook-prospection-cabinet-ec-2026): Séquences, messages et cadence d'approche.
-- [Guide du démarchage client pour experts-comptables](/blog/guide-demarchage-client-expert-comptable): Cadre déontologique depuis 2014, méthode en 5 étapes, canaux, erreurs à éviter.
+- [Démarcher et trouver des clients quand on est expert-comptable](/blog/guide-demarchage-client-expert-comptable): Cadre déontologique depuis 2014, méthode en 5 étapes, canaux, messages de premier contact, erreurs à éviter, cas EM Partners et San Group.
 - [Fichier SIRET vs plan d'action](/blog/fichier-siret-vs-plan-action-comptable): Pourquoi une liste de SIREN ne produit pas de rendez-vous.
 - [Créer le site web d'un cabinet d'expertise comptable](/blog/creer-site-web-expert-comptable-guide): ICP, arborescence, tunnel de conversion, socle technique, déontologie, RGPD, budget.
 - [Référencement local expert-comptable](/blog/referencement-local-expert-comptable): Fiche Google Business Profile, avis, NAP, pages locales, netlinking, visibilité dans les assistants IA, plan 90 jours.
 - [5 leviers pour provoquer la croissance d'un cabinet](/blog/5-leviers-croissance-cabinet-expertise-comptable): Réseau prescripteur, spécialisation, automatisation, LinkedIn, timing de création.
 - [Moderniser son cabinet avec l'IA](/blog/moderniser-cabinet-expertise-comptable-ia): Cas d'usage IA concrets en cabinet.
 - [Lexique marketing pour experts-comptables](/blog/lexique-marketing-expert-comptable): ICP, scoring, pipeline, touchpoints, CAC traduits pour le métier.
-- [Cas client EM Partners](/blog/cas-client-empartners): Accompagnement sur l'image de marque, le site et la visibilité locale. Référence historique communiquée : 95 avis Google, 5,0/5, non recontrôlée à ce jour. Aucun volume de leads ou de signatures attesté n'est présenté comme un résultat mesuré.
+- [Cas client EM Partners](/blog/cas-client-empartners): Image de marque, site, fiche Google puis détection de leads. Résultats confirmés par le cabinet six mois après l'activation (février 2026) : 3 leads qualifiés par semaine, environ 35 % transformés en rendez-vous, 12 jours de délai médian de signature, 95 avis Google à 5,0/5. Non garantis pour un autre cabinet.
+- [Cas client San Group](/blog/cas-client-san-group): Cabinet S.A.N Group (Claire et Ilan Koohen, Levallois-Perret) accompagné sur quatre volets de l'offre Marque & visibilité : identité et positionnement, site, contenus et référencement, formulaires et parcours de contact. Aucun résultat de trafic ou de clientèle n'est publié à ce stade.
 
 ## Limites de citation et de performance
 

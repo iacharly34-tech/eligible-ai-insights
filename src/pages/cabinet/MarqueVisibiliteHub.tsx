@@ -44,7 +44,13 @@ const cases = [
       "Site, fiche Google, image de marque, référencement et indexation par les assistants IA. 5,0 / 5 sur 95 avis Google. Client Eligibly depuis février 2026.",
   },
   {
-    label: "Kit marketing 2026 pour experts-comptables",
+    label: "Cas client San Group — rendre les missions du cabinet concrètes",
+    href: "/blog/cas-client-san-group",
+    detail:
+      "Identité et positionnement, site, contenus et référencement, parcours de contact : les choix effectués pour le cabinet de Claire et Ilan Koohen à Levallois-Perret.",
+  },
+  {
+    label: "Démarcher et trouver des clients quand on est expert-comptable",
     href: "/blog/guide-demarchage-client-expert-comptable",
     detail: "12 axes de différenciation, lead magnets, réseau de prescripteurs et checklist opérationnelle.",
   },
@@ -173,6 +179,7 @@ const MarqueVisibiliteHub = () => (
       { label: "Présence digitale du cabinet", href: "/presence-digitale-cabinet-comptable" },
       { label: "Leads experts-comptables", href: "/leads-experts-comptables" },
       { label: "Cas client EM Partners", href: "/blog/cas-client-empartners" },
+      { label: "Cas client San Group", href: "/blog/cas-client-san-group" },
       { label: "Canaux d'activation", href: "/canaux-activation" },
     ]}
   >

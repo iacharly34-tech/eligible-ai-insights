@@ -23,7 +23,8 @@ const CasClientEmpartners = () => (
       { label: "INSEE — Créations d'entreprises", url: "https://www.insee.fr/fr/statistiques/2015204" },
     ]}
     related={[
-      { title: "Kit marketing 2026 pour experts-comptables", href: "/blog/guide-demarchage-client-expert-comptable" },
+      { title: "Cas client San Group : identité, site, contenus et parcours de contact", href: "/blog/cas-client-san-group" },
+      { title: "Démarcher et trouver des clients quand on est expert-comptable", href: "/blog/guide-demarchage-client-expert-comptable" },
       { title: "5 leviers concrets pour provoquer la croissance d'un cabinet", href: "/blog/5-leviers-croissance-cabinet-expertise-comptable" },
     ]}
   >
@@ -72,7 +73,7 @@ const CasClientEmpartners = () => (
 
     <h3>3.3. Référencement local et Google Business Profile</h3>
     <p>
-      Pour un cabinet d'expertise comptable, la recherche locale est critique. Nous avons structuré la fiche Google Business Profile du cabinet (6 rue de Verdun, Charenton-le-Pont), harmonisé les NAP (Nom, Adresse, Téléphone) sur les annuaires professionnels — dont l'annuaire de l'Ordre des experts-comptables — et industrialisé la collecte d'<strong>avis clients</strong> réels après chaque livrable. Résultat mesurable : <strong>95 avis Google, note de 5,0 / 5</strong>. Ce socle amplifie tout le reste : ces avis ne prouvent ni une première position locale ni un effet causal de l’accompagnement. La référence de 95 avis à 5,0/5 a été communiquée pour ce cas ; elle n’a pas été recontrôlée à la date de cette révision.
+      Pour un cabinet d'expertise comptable, la recherche locale est critique. Nous avons structuré la fiche Google Business Profile du cabinet (6 rue de Verdun, Charenton-le-Pont), harmonisé les NAP (Nom, Adresse, Téléphone) sur les annuaires professionnels — dont l'annuaire de l'Ordre des experts-comptables — et industrialisé la collecte d'<strong>avis clients</strong> réels après chaque livrable. Résultat mesurable : <strong>95 avis Google, note de 5,0 / 5</strong>. Ce socle amplifie tout le reste ; ces avis ne prouvent ni une première position locale ni un effet causal de l’accompagnement.
     </p>
 
     <EmpartnersGoogleReviews lang="fr" />
@@ -151,7 +152,10 @@ const CasClientEmpartners = () => (
       Si vous êtes en phase de lancement, de croissance ou de repositionnement, le schéma appliqué chez Empartners est reproductible : audit du socle digital, reconstruction de l'image de marque et du site, activation du moteur Eligibly sur votre zone et votre ICP.
     </p>
     <p>
-      La première étape est un diagnostic de 30 minutes pour qualifier si votre profil, votre zone et votre cible permettent d'obtenir des résultats comparables — et si non, on vous le dit franchement.
+      La première étape est un <a href="/demo">échange de 30 minutes</a> pour qualifier si votre profil, votre zone et votre cible permettent d'obtenir des résultats comparables — et si non, nous vous le disons franchement.
+    </p>
+    <p>
+      Pour aller plus loin : l'offre <a href="/marque-et-visibilite-expert-comptable">Marque &amp; visibilité</a>, l'offre <a href="/leads-experts-comptables">Détection &amp; prospection</a>, un <a href="/pourquoi-ce-lead-est-prioritaire">exemple de fiche lead</a> et le <a href="/blog/cas-client-san-group">cas San Group</a>, centré sur le site et le parcours de contact.
     </p>
   </ArticleShell>
 );

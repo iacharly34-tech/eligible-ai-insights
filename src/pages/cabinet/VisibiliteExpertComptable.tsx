@@ -81,7 +81,7 @@ const VisibiliteExpertComptable = () => (
       { label: "Image de marque du cabinet", href: "/image-de-marque-expert-comptable" },
       { label: "Présence digitale du cabinet", href: "/presence-digitale-cabinet-comptable" },
       { label: "Cas client EM Partners", href: "/blog/cas-client-empartners" },
-      { label: "Kit marketing 2026 pour experts-comptables", href: "/blog/guide-demarchage-client-expert-comptable" },
+      { label: "Démarcher et trouver des clients quand on est expert-comptable", href: "/blog/guide-demarchage-client-expert-comptable" },
     ]}
   />
 );

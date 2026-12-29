@@ -47,6 +47,7 @@ import { Route as Blog5LeviersCroissanceCabinetExpertiseComptableRouteImport } f
 import { Route as BlogBarometreAcquisitionCabinetEc2026RouteImport } from './routes/blog/barometre-acquisition-cabinet-ec-2026'
 import { Route as BlogBarometreImmatriculationsJuillet2026RouteImport } from './routes/blog/barometre-immatriculations-juillet-2026'
 import { Route as BlogCasClientEmpartnersRouteImport } from './routes/blog/cas-client-empartners'
+import { Route as BlogCasClientSanGroupRouteImport } from './routes/blog/cas-client-san-group'
 import { Route as BlogChurnCabinetExpertiseComptableRouteImport } from './routes/blog/churn-cabinet-expertise-comptable'
 import { Route as BlogCoutAcquisitionClientCabinetComptableRouteImport } from './routes/blog/cout-acquisition-client-cabinet-comptable'
 import { Route as BlogCreationsEntreprisesFrance2025RouteImport } from './routes/blog/creations-entreprises-france-2025'
@@ -286,6 +287,11 @@ const BlogBarometreImmatriculationsJuillet2026Route =
 const BlogCasClientEmpartnersRoute = BlogCasClientEmpartnersRouteImport.update({
   id: '/blog/cas-client-empartners',
   path: '/blog/cas-client-empartners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogCasClientSanGroupRoute = BlogCasClientSanGroupRouteImport.update({
+  id: '/blog/cas-client-san-group',
+  path: '/blog/cas-client-san-group',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogChurnCabinetExpertiseComptableRoute =
@@ -532,6 +538,7 @@ export interface FileRoutesByFullPath {
   '/blog/barometre-acquisition-cabinet-ec-2026': typeof BlogBarometreAcquisitionCabinetEc2026Route
   '/blog/barometre-immatriculations-juillet-2026': typeof BlogBarometreImmatriculationsJuillet2026Route
   '/blog/cas-client-empartners': typeof BlogCasClientEmpartnersRoute
+  '/blog/cas-client-san-group': typeof BlogCasClientSanGroupRoute
   '/blog/churn-cabinet-expertise-comptable': typeof BlogChurnCabinetExpertiseComptableRoute
   '/blog/cout-acquisition-client-cabinet-comptable': typeof BlogCoutAcquisitionClientCabinetComptableRoute
   '/blog/creations-entreprises-france-2025': typeof BlogCreationsEntreprisesFrance2025Route
@@ -607,6 +614,7 @@ export interface FileRoutesByTo {
   '/blog/barometre-acquisition-cabinet-ec-2026': typeof BlogBarometreAcquisitionCabinetEc2026Route
   '/blog/barometre-immatriculations-juillet-2026': typeof BlogBarometreImmatriculationsJuillet2026Route
   '/blog/cas-client-empartners': typeof BlogCasClientEmpartnersRoute
+  '/blog/cas-client-san-group': typeof BlogCasClientSanGroupRoute
   '/blog/churn-cabinet-expertise-comptable': typeof BlogChurnCabinetExpertiseComptableRoute
   '/blog/cout-acquisition-client-cabinet-comptable': typeof BlogCoutAcquisitionClientCabinetComptableRoute
   '/blog/creations-entreprises-france-2025': typeof BlogCreationsEntreprisesFrance2025Route
@@ -684,6 +692,7 @@ export interface FileRoutesById {
   '/blog/barometre-acquisition-cabinet-ec-2026': typeof BlogBarometreAcquisitionCabinetEc2026Route
   '/blog/barometre-immatriculations-juillet-2026': typeof BlogBarometreImmatriculationsJuillet2026Route
   '/blog/cas-client-empartners': typeof BlogCasClientEmpartnersRoute
+  '/blog/cas-client-san-group': typeof BlogCasClientSanGroupRoute
   '/blog/churn-cabinet-expertise-comptable': typeof BlogChurnCabinetExpertiseComptableRoute
   '/blog/cout-acquisition-client-cabinet-comptable': typeof BlogCoutAcquisitionClientCabinetComptableRoute
   '/blog/creations-entreprises-france-2025': typeof BlogCreationsEntreprisesFrance2025Route
@@ -761,6 +770,7 @@ export interface FileRouteTypes {
     | '/blog/barometre-acquisition-cabinet-ec-2026'
     | '/blog/barometre-immatriculations-juillet-2026'
     | '/blog/cas-client-empartners'
+    | '/blog/cas-client-san-group'
     | '/blog/churn-cabinet-expertise-comptable'
     | '/blog/cout-acquisition-client-cabinet-comptable'
     | '/blog/creations-entreprises-france-2025'
@@ -836,6 +846,7 @@ export interface FileRouteTypes {
     | '/blog/barometre-acquisition-cabinet-ec-2026'
     | '/blog/barometre-immatriculations-juillet-2026'
     | '/blog/cas-client-empartners'
+    | '/blog/cas-client-san-group'
     | '/blog/churn-cabinet-expertise-comptable'
     | '/blog/cout-acquisition-client-cabinet-comptable'
     | '/blog/creations-entreprises-france-2025'
@@ -912,6 +923,7 @@ export interface FileRouteTypes {
     | '/blog/barometre-acquisition-cabinet-ec-2026'
     | '/blog/barometre-immatriculations-juillet-2026'
     | '/blog/cas-client-empartners'
+    | '/blog/cas-client-san-group'
     | '/blog/churn-cabinet-expertise-comptable'
     | '/blog/cout-acquisition-client-cabinet-comptable'
     | '/blog/creations-entreprises-france-2025'
@@ -988,6 +1000,7 @@ export interface RootRouteChildren {
   BlogBarometreAcquisitionCabinetEc2026Route: typeof BlogBarometreAcquisitionCabinetEc2026Route
   BlogBarometreImmatriculationsJuillet2026Route: typeof BlogBarometreImmatriculationsJuillet2026Route
   BlogCasClientEmpartnersRoute: typeof BlogCasClientEmpartnersRoute
+  BlogCasClientSanGroupRoute: typeof BlogCasClientSanGroupRoute
   BlogChurnCabinetExpertiseComptableRoute: typeof BlogChurnCabinetExpertiseComptableRoute
   BlogCoutAcquisitionClientCabinetComptableRoute: typeof BlogCoutAcquisitionClientCabinetComptableRoute
   BlogCreationsEntreprisesFrance2025Route: typeof BlogCreationsEntreprisesFrance2025Route
@@ -1290,6 +1303,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/cas-client-empartners'
       fullPath: '/blog/cas-client-empartners'
       preLoaderRoute: typeof BlogCasClientEmpartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/cas-client-san-group': {
+      id: '/blog/cas-client-san-group'
+      path: '/blog/cas-client-san-group'
+      fullPath: '/blog/cas-client-san-group'
+      preLoaderRoute: typeof BlogCasClientSanGroupRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/churn-cabinet-expertise-comptable': {
@@ -1607,6 +1627,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogBarometreImmatriculationsJuillet2026Route:
     BlogBarometreImmatriculationsJuillet2026Route,
   BlogCasClientEmpartnersRoute: BlogCasClientEmpartnersRoute,
+  BlogCasClientSanGroupRoute: BlogCasClientSanGroupRoute,
   BlogChurnCabinetExpertiseComptableRoute:
     BlogChurnCabinetExpertiseComptableRoute,
   BlogCoutAcquisitionClientCabinetComptableRoute:

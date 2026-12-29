@@ -3,14 +3,15 @@ import { KitTimingTimeline, KitPillars12, KitFourCategories } from "@/components
 
 const GuideDemarchageClientCabinet = () => (
   <ArticleShell
-    badge="Kit marketing cabinet"
-    title="Kit marketing 2026 pour experts-comptables : sortir de la posture d'attente"
-    subtitle="Cadre déontologique, présence sociale, canaux fluides, démarchage, timing d'immatriculation et checklist marketing en 12 axes : site web, Google avis, SEO, LLM, réseaux sociaux, formulaires de contact, outbound Eligibly, canal prescripteur, lead magnets, webinaires, témoignages et parrainage."
+    badge="Guide acquisition client"
+    title="Démarcher et trouver des clients quand on est expert-comptable : le guide 2026"
+    subtitle="Ce que la déontologie autorise, qui cibler, quels canaux utiliser, quoi dire au premier contact et comment mesurer. Avec une checklist en 12 axes et deux cas de cabinets accompagnés : EM Partners et San Group."
     date="2026-07-27"
+    dateModified="2026-12-29"
     readTime="14 min de lecture"
     url="/blog/guide-demarchage-client-expert-comptable"
-    description="Kit marketing 2026 pour experts-comptables : cadre déontologique post-2014, présence sociale, canaux fluides (Slack, WhatsApp), démarchage direct, timing d'immatriculation et checklist marketing en 12 axes (site web qui convertit, Google avis, SEO, visibilité LLM, réseaux sociaux, formulaires de contact, outbound Eligibly, canal prescripteur, lead magnets, webinaires, témoignages et parrainage). Sources CNOEC, INSEE, Légifrance. Cas EM Partners : image de marque et visibilité locale."
-    category="Kit marketing cabinet"
+    description="Guide 2026 pour démarcher et trouver des clients quand on est expert-comptable : cadre déontologique depuis 2014, cible, canaux, messages de premier contact, timing d'immatriculation, erreurs à éviter et checklist en 12 axes. Sources CNOEC, INSEE, Légifrance. Cas EM Partners et San Group."
+    category="Guide acquisition client"
     sources={[
       { label: "OEC — Code de déontologie des professionnels de l'expertise comptable", url: "https://www.experts-comptables.fr/code-de-deontologie" },
       { label: "SIC — 75e Congrès de l'Ordre : Osez le marketing", url: "https://www.experts-comptables.fr/sic-emissions-evenements-presse/sic-webzine/75e-congres-osez-le-marketing" },
@@ -22,20 +23,36 @@ const GuideDemarchageClientCabinet = () => (
       { label: "CNOEC — Les chiffres de la profession 2025 (22 000 EC, 186 000 salariés)", url: "https://evenements.experts-comptables.org/evenement/les-chiffres-de-la-profession-2025" },
       { label: "OEC Paris — Rapport moral 2024", url: "https://www.oec-paris.fr/wp-content/uploads/2025/07/rapport-moral-2024.pdf" },
       { label: "Cas client Eligibly — Empartners", url: "https://empartners.fr" },
+      { label: "Cas client Eligibly — Cabinet S.A.N Group", url: "https://www.san-group.fr" },
     ]}
     related={[
+      { title: "Cas client EM Partners : 3 leads qualifiés par semaine en 6 mois", href: "/blog/cas-client-empartners" },
+      { title: "Cas client San Group : identité, site, contenus et parcours de contact", href: "/blog/cas-client-san-group" },
+      { title: "Offre Détection & prospection : leads pour experts-comptables", href: "/leads-experts-comptables" },
+      { title: "Offre Marque & visibilité", href: "/marque-et-visibilite-expert-comptable" },
+      { title: "Comment trouver des clients pour un cabinet comptable", href: "/trouver-des-clients-cabinet-comptable" },
       { title: "5 leviers concrets pour provoquer la croissance d'un cabinet", href: "/blog/5-leviers-croissance-cabinet-expertise-comptable" },
       { title: "Playbook 2026 — La prospection en cabinet EC", href: "/blog/playbook-prospection-cabinet-ec-2026" },
     ]}
   >
     <p>
-      <strong>Le marketing n'est plus un tabou pour les experts-comptables.</strong> Depuis la réforme de 2014, il est autorisé — et depuis le 75<sup>e</sup> Congrès de l'OEC, il est presque un devoir de gestion. Pourtant, la plupart des cabinets restent en posture d'attente : site vitrine, bouche-à-oreille, et l'espoir qu'un client « tombe » au bon moment.
+      <strong>En bref.</strong> Un expert-comptable a le droit de démarcher de nouveaux clients depuis 2014, à condition de rester loyal, exact et respectueux des confrères. Pour signer, la méthode tient en cinq points : choisir une cible précise, rendre le cabinet vérifiable en ligne, contacter les dirigeants dans les premières semaines qui suivent l'immatriculation, ouvrir l'échange par une information utile à leur situation, puis mesurer rendez-vous et signatures. Ce guide détaille chaque point, avec des messages types et deux cabinets accompagnés par Eligibly.
+    </p>
+    <table>
+      <thead><tr><th scope="col">Question</th><th scope="col">Réponse courte</th><th scope="col">Section</th></tr></thead>
+      <tbody>
+        <tr><td>Ai-je le droit de démarcher ?</td><td>Oui, depuis 2014, sous réserve de loyauté et d'exactitude</td><td>1</td></tr>
+        <tr><td>Qui cibler ?</td><td>Un profil précis : forme juridique, activité, zone, ancienneté</td><td>3</td></tr>
+        <tr><td>Par quel canal ?</td><td>Prescripteurs, LinkedIn, e-mail puis appel aux sociétés récemment créées</td><td>3 et 7</td></tr>
+        <tr><td>Que dire au premier contact ?</td><td>Un fait daté sur la société, une information utile, une proposition de 20 minutes</td><td>6</td></tr>
+        <tr><td>Qu'en attendre ?</td><td>Deux cas documentés : EM Partners et San Group</td><td>8</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Depuis le 75<sup>e</sup> Congrès de l'OEC, le marketing est présenté comme un acte de gestion du cabinet. Pourtant, beaucoup de cabinets restent en attente : site vitrine, bouche-à-oreille, et l'espoir qu'un client se présente au bon moment. Or les créateurs d'entreprise choisissent leur expert-comptable dans les premières semaines. Le cabinet qui se manifeste alors, avec un message pertinent, est celui qui est comparé ; celui qui attend la recommandation ne l'est pas.
     </p>
     <p>
-      En 2026, cette posture coûte cher. Le marché s'est concentré, digitalisé et concurrentiel. Les créateurs d'entreprises choisissent leur expert-comptable dans les premières semaines. Celui qui arrive en premier avec le bon message gagne la signature. Celui qui attend la recommandation subit son marché.
-    </p>
-    <p>
-      Ce <strong>kit marketing</strong> vous donne une trame complète pour passer de la posture d'attente à une <strong>machine d'acquisition maîtrisée</strong> : cadre déontologique, définition de votre client idéal, présence sociale, fluidification des canaux de contact, démarchage direct, timing d'immatriculation et, en fin d'article, une <strong>checklist marketing en 12 axes</strong> (site web qui convertit, Google avis, SEO, visibilité LLM, réseaux sociaux, formulaires de contact, outbound Eligibly, canal prescripteur, lead magnets, webinaires, témoignages et parrainage). Tout est sourcé, conforme et directement applicable.
+      En fin d'article, une <strong>checklist marketing en 12 axes</strong> reprend l'ensemble : site, avis Google, référencement, visibilité dans les assistants IA, réseaux sociaux, formulaires, prospection sur immatriculations, prescripteurs, contenus téléchargeables, webinaires, témoignages et parrainage. Si vous cherchez d'abord une vue d'ensemble des canaux, lisez <a href="/trouver-des-clients-cabinet-comptable">comment trouver des clients pour un cabinet comptable</a>.
     </p>
 
     <KitPillars12 />
@@ -167,8 +184,33 @@ const GuideDemarchageClientCabinet = () => (
       Ce n'est pas cosmétique : la <strong>facilité de contact</strong> est un critère de choix explicite pour les créateurs. Un cabinet difficilement joignable perd la vente avant même la première proposition. La meilleure prospection du monde ne sert à rien si le prospect ne peut pas vous joindre facilement.
     </p>
 
-    <h2>6. Cas client — EM Partners : périmètre et preuves</h2>
-    <p>Le <a href="/blog/cas-client-empartners">cas EM Partners</a> décrit l’accompagnement sur la marque, le site et la visibilité locale. La référence historique de 95 avis Google à 5,0/5 n’a pas été recontrôlée à cette date. Aucun volume hebdomadaire de leads ni de signatures n’est attesté par une mesure publiée : ce cas ne constitue pas une promesse de performance.</p>
+    <h2>6. Que dire au premier contact : trois messages types</h2>
+    <p>
+      Un premier message efficace contient trois éléments : <strong>un fait daté</strong> qui prouve que vous avez regardé le dossier, <strong>une information utile</strong> que le dirigeant peut exploiter même sans vous répondre, et <strong>une proposition courte</strong>. Il ne contient ni liste de prestations, ni tarif, ni comparaison avec un confrère.
+    </p>
+    <table>
+      <thead><tr><th scope="col">Canal</th><th scope="col">Exemple de message</th><th scope="col">À éviter</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>E-mail</td>
+          <td>« Madame, votre SASU de conseil informatique a été immatriculée le 12 juillet. Votre première déclaration de TVA approche : le choix entre régime réel normal et simplifié se fait maintenant et engage l'exercice. Je vous envoie une note d'une page sur ce point si vous le souhaitez. »</td>
+          <td>Une pièce jointe commerciale non sollicitée</td>
+        </tr>
+        <tr>
+          <td>LinkedIn</td>
+          <td>« Bonjour, félicitations pour la création de votre société. J'accompagne des SARL de restauration à Lyon ; la question de la TVA sur la vente à emporter revient souvent la première année. Je peux vous transmettre notre mémo si cela vous est utile. »</td>
+          <td>Une demande de rendez-vous dès l'invitation</td>
+        </tr>
+        <tr>
+          <td>Appel</td>
+          <td>« Je vous appelle au sujet de votre société créée le mois dernier. Avez-vous déjà arrêté votre date de clôture et votre mode de rémunération ? Je peux vous exposer les deux options en vingt minutes, cette semaine ou la suivante. »</td>
+          <td>Lire un argumentaire sans poser de question</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      Ces exemples sont des modèles à adapter : les sociétés et dates sont fictives. Dans l'offre <a href="/leads-experts-comptables">Détection &amp; prospection</a>, chaque fiche propose le canal et l'angle d'approche à partir des données de la société ; un <a href="/pourquoi-ce-lead-est-prioritaire">exemple de fiche lead</a> montre le résultat. Les séquences complètes par canal figurent dans les <a href="/canaux-activation">canaux d'activation</a>.
+    </p>
 
     <h2>7. Le canal le plus sous-estimé : le timing d'immatriculation</h2>
     <p>
@@ -190,7 +232,30 @@ const GuideDemarchageClientCabinet = () => (
       Là où les fichiers SIRET livrent une liste morte, Eligibly livre une <strong>décision commerciale</strong> : qui contacter aujourd'hui, sur quel canal, avec quel message. Le timing d'immatriculation est le levier qui transforme une méthode marketing en résultats mesurables rapidement.
     </p>
 
-    <h2>8. Les erreurs à éviter</h2>
+    <h2>8. Deux cabinets accompagnés : ce que montre le terrain</h2>
+    <p>
+      Le démarchage ne produit des rendez-vous que si le dirigeant contacté trouve, en vérifiant le cabinet, une présence claire et crédible. Les deux cas ci-dessous illustrent chacune des deux couches.
+    </p>
+    <table>
+      <thead><tr><th scope="col">Cabinet</th><th scope="col">Ce qui a été construit</th><th scope="col">Ce qui est mesuré</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a href="/blog/cas-client-empartners">EM Partners</a> — Mickael Fellous, Charenton-le-Pont</td>
+          <td>Image de marque, site, fiche Google et collecte d'avis, puis détection quotidienne des sociétés nouvellement créées</td>
+          <td>Six mois après l'activation (février 2026), chiffres confirmés par le cabinet : 3 leads qualifiés par semaine, environ 35 % transformés en rendez-vous, 12 jours de délai médian entre premier contact et lettre de mission, 95 avis Google à 5,0/5</td>
+        </tr>
+        <tr>
+          <td><a href="/blog/cas-client-san-group">San Group</a> — Claire et Ilan Koohen, Levallois-Perret</td>
+          <td>Identité et positionnement, site organisé par mission, clientèle et statut, contenus et référencement, parcours de contact avec message pré-qualifié</td>
+          <td>Choix et livrables vérifiables sur le site du cabinet ; aucun résultat de trafic ou de clientèle n'est publié à ce stade</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      Ces résultats ne sont pas une garantie : ils dépendent de la cible, de la zone et du temps que les associés consacrent aux contacts. Ils indiquent l'ordre des opérations : d'abord le socle (offre <a href="/marque-et-visibilite-expert-comptable">Marque &amp; visibilité</a>), ensuite le flux (offre <a href="/leads-experts-comptables">Détection &amp; prospection</a>).
+    </p>
+
+    <h2>9. Les erreurs à éviter</h2>
     <p>
       Même avec la bonne méthode, certains écueils reviennent. Les voici, avec des exemples concrets pour les repérer avant qu'ils ne coûtent des rendez-vous.
     </p>
@@ -218,9 +283,9 @@ const GuideDemarchageClientCabinet = () => (
       Éviter ces erreurs, c'est déjà gagner la moitié de la bataille. L'autre moitié tient dans l'exécution quotidienne — et dans la checklist qui suit.
     </p>
 
-    <h2>9. Checklist marketing : les 12 axes qui génèrent des rendez-vous</h2>
+    <h2>10. Checklist marketing : les 12 axes qui génèrent des rendez-vous</h2>
     <p>
-      Un cabinet invisible en ligne n'existe pas pour les créateurs d'aujourd'hui. Cette checklist ne vise pas à faire de vous un expert technique : elle identifie les 12 axes concrets qui font la différence entre un site vitrine et une machine d'acquisition. Elle s'appuie sur les orientations du CNOEC (Leadtech 2026, travaux Data & IA), les retours de nos cabinets pilotes et le cas EM Partners, sans extrapolation de résultats commerciaux.
+      Un cabinet invisible en ligne n'existe pas pour les créateurs d'aujourd'hui. Cette checklist ne vise pas à faire de vous un expert technique : elle identifie les 12 axes concrets qui font la différence entre un site vitrine et une machine d'acquisition. Elle s'appuie sur les orientations du CNOEC (Leadtech 2026, travaux Data & IA), les retours de nos cabinets pilotes et les cas EM Partners et San Group.
     </p>
 
     <h3>1. Site web qui convertit</h3>
@@ -375,8 +440,16 @@ const GuideDemarchageClientCabinet = () => (
       Le message du 75<sup>e</sup> Congrès de l'OEC tient en une ligne : <em>le marketing n'est plus un tabou, c'est un devoir de gestion</em>. Un cabinet qui ne pilote pas son acquisition subit son marché ; un cabinet qui structure sa démarche — ICP, offre, visibilité, démarchage, mesure — reprend la main.
     </p>
     <p>
-      <strong>Le bon client, au bon moment, avec le bon message.</strong> C'est exactement ce à quoi sert Eligibly : transformer chaque matin les immatriculations de la veille en RDV signés. Vous avez maintenant la trame. Il ne reste plus qu'à l'activer.
+      <strong>Le bon client, au bon moment, avec le bon message.</strong> C'est l'objet d'Eligibly : rendre le cabinet vérifiable, puis signaler chaque jour les sociétés nouvellement créées qui correspondent à sa cible.
     </p>
+    <h3>Pour passer à l'action</h3>
+    <ul>
+      <li><a href="/demo">Prendre rendez-vous pour une démonstration</a> : 30 minutes sur votre zone et votre cible.</li>
+      <li><a href="/leads-experts-comptables">Offre Détection &amp; prospection</a> : leads scorés à partir de 10 € par lead, pilote de 14 jours sans carte bancaire.</li>
+      <li><a href="/marque-et-visibilite-expert-comptable">Offre Marque &amp; visibilité</a> : site, fiche Google, avis et présence dans les assistants IA.</li>
+      <li><a href="/prospection-cabinet-comptable">Méthode de prospection en cabinet</a> et <a href="/simulateur-roi-ia-cabinet">simulateur de valeur client</a> pour chiffrer l'enjeu.</li>
+      <li>Les cas <a href="/blog/cas-client-empartners">EM Partners</a> et <a href="/blog/cas-client-san-group">San Group</a>, pour voir le détail de ce qui a été réalisé.</li>
+    </ul>
   </ArticleShell>
 );
 
