@@ -28,6 +28,41 @@ const CasClientEmpartners = () => (
       { title: "5 leviers concrets pour provoquer la croissance d'un cabinet", href: "/blog/5-leviers-croissance-cabinet-expertise-comptable" },
     ]}
   >
+    <section
+      aria-label="Synthèse des résultats EM Partners"
+      data-testid="empartners-results-summary"
+      className="mb-10 border border-editorial-ink/20 border-t-4 border-t-editorial-terracotta bg-background p-5 md:p-6"
+    >
+      <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
+        <div className="font-display text-xl md:text-2xl font-semibold text-editorial-ink">
+          Les résultats en un coup d’œil
+        </div>
+        <div className="max-w-[42ch] text-xs leading-relaxed text-editorial-ink/70 md:text-right">
+          <span className="font-semibold text-editorial-ink">Période de mesure :</span>{' '}
+          les six premiers mois d’activation du moteur Eligibly, à partir de février 2026.
+        </div>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-3">
+        {[
+          { value: '3', label: 'leads qualifiés par semaine' },
+          { value: '≈ 35 %', label: 'des leads transformés en rendez-vous' },
+          { value: '12 jours', label: 'délai médian du premier contact à la signature' },
+        ].map((metric) => (
+          <div key={metric.label} className="border border-editorial-ink/15 bg-editorial-paper p-4">
+            <div className="font-display text-3xl font-semibold leading-none text-editorial-terracotta">
+              {metric.value}
+            </div>
+            <div className="mt-3 text-sm leading-snug text-editorial-ink/80">
+              {metric.label}
+            </div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-5 border-t border-editorial-ink/10 pt-4 text-xs leading-relaxed text-editorial-ink/65">
+        Chiffres confirmés par le cabinet. Le délai de signature correspond à la lettre de mission.
+      </div>
+    </section>
+
     <h2>1. Le contexte : un cabinet en création qui doit exister avant de recruter</h2>
     <p>
       <strong>Empartners</strong> est un cabinet d'expertise comptable dirigé par <strong>Mickael Fellous</strong>, positionné sur l'accompagnement des dirigeants de SASU, SAS, EURL, SARL et SEL. Au lancement, le défi n'était pas technique : il fallait <strong>exister sur internet, être visible dans les LLM et être reconnu</strong> comme un cabinet crédible avant même le premier contact commercial.
