@@ -194,6 +194,8 @@ export const ArticleShell = ({
                 [&_li]:relative [&_li]:border-b [&_li]:border-editorial-ink/10 [&_li]:py-3 [&_li]:pl-7 [&_li]:text-editorial-ink/85
                 [&_li::marker]:font-semibold [&_li::marker]:text-editorial-terracotta
                 [&_strong]:text-editorial-ink [&_strong]:font-semibold
+                [&_table]:block [&_table]:w-full [&_table]:overflow-x-auto [&_table]:my-8 [&_table]:border-collapse [&_table]:text-[0.95rem] [&_th]:border-b-2 [&_th]:border-editorial-ink/25 [&_th]:px-3 [&_th]:py-2.5 [&_th]:text-left [&_th]:font-semibold [&_th]:text-editorial-ink [&_td]:border-b [&_td]:border-editorial-ink/10 [&_td]:px-3 [&_td]:py-2.5 [&_td]:align-top [&_td]:text-editorial-ink/85
+                [&_figure]:my-10 [&_figure_img]:w-full [&_figure_img]:h-auto [&_figure_img]:border [&_figure_img]:border-editorial-ink/15 [&_figcaption]:mt-3 [&_figcaption]:text-sm [&_figcaption]:text-editorial-ink/65
                 [&_a]:text-editorial-terracotta [&_a]:underline [&_a]:decoration-editorial-terracotta/35 [&_a]:underline-offset-4 hover:[&_a]:decoration-editorial-terracotta
                 [&_blockquote]:relative [&_blockquote]:border-l-4 [&_blockquote]:border-editorial-terracotta [&_blockquote]:bg-editorial-mustard/10 [&_blockquote]:pl-7 [&_blockquote]:pr-6 [&_blockquote]:py-7 [&_blockquote]:font-display [&_blockquote]:text-xl md:[&_blockquote]:text-2xl [&_blockquote]:not-italic [&_blockquote]:text-editorial-ink [&_blockquote]:my-10">
                 {structuredChildren}
